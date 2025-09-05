@@ -1,0 +1,65 @@
+/* ======================= RESET BÁSICO ======================= */
+/* Remove margens e paddings padrão e ajusta o box-sizing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Trabalhando com váriaveis de CSS (Para as coisas) */
+:root {
+  --cor-primaria: #F9003d;
+  --cor-secundaria: #a259f7;
+  --cor-destaque: #ffaf00;
+  --fundo-escuro: #080324;
+  --texto-claro: #fff;
+  --texto-cinza: #c7bab3;
+}
+
+/* Estilos Gerais */
+body {
+  background-color: var(--fundo-escuro);
+  color: var(--texto-claro);
+  font-family: 'Bebas Neue', sans-serif;
+  line-height: 1.6;
+  font-size: 18px;
+}
+
+/* Estilos para tag adress para remover o itálico padrao do navegador */
+address{
+  font-style: normal;
+}
+
+/* Container padrao para centralizar */
+.container{
+  width: 85%;
+  max-width: 1200PX;
+  margin: 0 auto;
+  padding: 1rem 0;
+}
+
+/* CABEÇALHO (HEADER) */
+.header {
+  background-color: var(--cor-primaria);
+  position: fixed;
+  width: 100%;
+  z-index: 10;
+  padding: 0.5rem 0;
+}
+.nav-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.logo {
+  height: 40px;
+}
+
+/* Menu de navegação */
+.menu {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+}
