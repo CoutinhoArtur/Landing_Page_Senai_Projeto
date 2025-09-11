@@ -76,7 +76,7 @@ address {
 .botao {
   background-color: var(--cor-secundaria);
   color: var(--texto-claro) !important; /* !important para sobrescrever a cor do link */
-  padding: 0.4rem 1.1rem;
+  padding: 0.4rem 0.4rem;
   border-radius: 4px;
   font-weight: 500;
   font-size: 1.0rem;
@@ -84,7 +84,7 @@ address {
 }
 .botao:hover {
   background: linear-gradient(135deg, var(--cor-secundaria), var(--cor-destaque));
-  box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+  box-shadow: 0 3px 12px rgba(0,0,0,0.4);
   transform: translateY(-2px) scale(1.05); /* Efeito de elevação */
 }
 
