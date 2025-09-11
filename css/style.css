@@ -57,7 +57,7 @@ address {
 /* Menu de navegação */
 .menu {
   display: flex;
-  gap: 1.3rem;
+  gap: 1.1rem;
   list-style: none; /* Remove os marcadores da lista */
 }
 .menu a {
